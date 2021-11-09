@@ -34,14 +34,14 @@ Can be set to null. Any values present in this arraylist will be set as a lore o
 
 A tick method. You can run whatever you want in this method.
 
-#### Things to know about Custom Item Classes
-
-Custom item classes must be registered in the `Registry` class. Items can be registered by using the `Registry#registerCustomItem`. Set the input as a new instance of the class.
-
-### Custom items as an `InstantiableCustomItem`
+### Custom items as an InstantiableCustomItem
 
 If you are creating items variants (things like [umbrellas](https://github.com/fishcute/ToughAsClient/wiki/Items#umbrellas) and [fans](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)), it is recommended to use this class. Otherwise, stick to creating items using [item objects](https://github.com/fishcute/ToughAsClient/wiki/For-Developers#custom-items-as-a-class).
 
 `InstantiableCustomItem` is very straightforward. Simply create one by creating a new instance of `InstantiableCustomItem`:
 
 `new InstantiableCustomItem(identifier, itemType, overrides, lore)`
+
+### Things to know about custom items
+
+Both [custom item classes](https://github.com/fishcute/ToughAsClient/wiki/For-Developers#custom-items-as-a-class) and [instantiable custom items](https://github.com/fishcute/ToughAsClient/wiki/For-Developers#custom-items-as-an-instantiablecustomitem) must  be registered in the `Registry` class. Items can be registered by using the `Registry#registerCustomItem`. Set the input as a new instance of the class.
