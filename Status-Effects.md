@@ -22,3 +22,96 @@ This effect can be given when the player has [Insanity](https://github.com/fishc
 
 ![darkness](https://i.imgur.com/MkY3lG3.gif)
 
+***
+
+# Drenched
+
+![drenched](https://user-images.githubusercontent.com/47741160/140668884-1e1c6b00-508f-4231-9047-860c6e9f88d4.png)
+
+Drenched will decrease the player's [temperature](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Temperature.md).
+
+This effect can be given if the player is being rained on without an [umbrella](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Umbrellas.md), or if the player is touching water.
+
+***
+
+# Dysentery
+
+![dysentery](https://user-images.githubusercontent.com/47741160/140668984-3428b13c-dd06-4e1c-8263-d519e8f88c31.png)
+
+Dysentery will drop the player's [thirst](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md) faster. The player will also occasionally throw up, putting the player into sneak position. Your water bar will turn greenish-blue when this effect is active.
+
+This effect can be acquired by drinking unsanitary water ([Water types](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Miscellaneous/Water%20Types.md))
+
+*The player not having a good time*
+
+![2021-11-07_19 55 25](https://user-images.githubusercontent.com/47741160/140669107-68cb30cf-742d-4644-a97b-b5ed1e1c5559.png)
+
+***
+
+# Hypernatremia
+
+![hypernatremia](https://user-images.githubusercontent.com/47741160/140669256-8f6f6ff3-eef2-40f3-9049-6bc35a9ee785.png)
+
+Hypernatremia will rapidly drop the player's [thirst](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md). Your water bar will turn whitish-yellow when this effect is active.
+
+This effect can be acquired by drinking ocean/beach water ([Water types](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Miscellaneous/Water%20Types.md))
+
+***
+
+# Hyperthermia
+
+![hyperthermia](https://user-images.githubusercontent.com/47741160/140736185-8aecb44d-a91a-4fda-a752-4827e3488991.png)
+
+Hyperthermia will force the player to drop their items if they hold them for too long. A [status message](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Miscellaneous/Status%20Message.md) will be sent to the player.
+
+This effect will be applied when the player's [temperature](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Temperature.md) goes above 74°. If the player's temperature goes below 60° and 40°, the remaining time will go down faster.
+
+*The player dropping an item*
+
+![2021-11-08_06 51 03](https://user-images.githubusercontent.com/47741160/140737279-a15b3620-27b5-48f2-8d21-d8b86d3ed22d.png)
+
+***
+
+# Hypothermia
+
+![hypothermia](https://user-images.githubusercontent.com/47741160/140736953-4c3e2863-9197-4ea3-b0c3-9777f8e1be41.png)
+
+Hypothermia will randomly stop the player from moving hotbar slots. When an item is "frozen" to the player's hand, a [status message](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Miscellaneous/Status%20Message.md) will be sent to the player. When active, the player's FOV will decrease.
+
+This effect will be applied when the player's [temperature](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Temperature.md) goes below 8°. If the player's temperature goes above 22° and 42°, the remaining time will go down faster.
+
+*The player's hand being frozen to an item*
+
+![2021-11-08_06 58 56](https://user-images.githubusercontent.com/47741160/140738267-c2fe1755-503e-4492-af0f-e086c73952db.png)
+
+***
+
+# Insanity
+
+![insanity](https://user-images.githubusercontent.com/47741160/140669411-65c66040-32b0-452f-a86e-9954d777a4e9.png)
+
+Insanity is a very complicated effect. While active, it will do various things such as:
+- Player will uncontrollably move around randomly.
+- Player's selected hotbar slot will randomly change.
+- Player will have the [darkness](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Darkness.md) effect applied randomly.
+- Player will recieve random [status messages](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Miscellaneous/Status%20Message.md).
+- Player will hear random sounds.
+- Something will be communicating with the player.
+
+This effect will be applied when the player's [sanity](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Sanity.md) is below 5.
+
+*Something is watching...*
+
+![2021-11-07_20 12 37](https://user-images.githubusercontent.com/47741160/140669937-3042f8fc-e5f4-4cd4-958b-9997e00a3e39.png)
+
+***
+
+# Refreshed
+
+![refreshed](https://user-images.githubusercontent.com/47741160/140738456-77270339-3aac-47c4-8af6-7700755cfac5.png)
+
+When active, refreshed will stop the player's [thirst](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md) from going down, even if they have [dysentery](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Dysentery.md) or [hypernatremia](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Hypernatremia.md)
+
+Refreshed can be acquired by drinking a potion or [cleaned water](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Miscellaneous/Cleaned%20Water.md)
+
+
