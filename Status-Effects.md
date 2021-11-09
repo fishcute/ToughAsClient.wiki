@@ -2,7 +2,9 @@
 
 Tough as Client includes a few client side status effect. Status effects will either give the player some sort of disadvantage, or a way to counter a disadvantage.
 
-These effects consist of:
+Below is a list of all status effects.
+
+### Status Effects
 - [Darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness)
 - [Dehydration](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dehydration)
 - [Drenched](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#drenched)
