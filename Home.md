@@ -1,3 +1,5 @@
+![logo](https://camo.githubusercontent.com/b642c83cb6dc29001e6c8ca18d85180b25a1d2d347d5982bedde10b0273345d0/68747470733a2f2f692e696d6775722e636f6d2f45544f6c5757432e706e67)
+
 # Tough As Client Wiki
 
 Welcome to the Tough as Client Wiki!
