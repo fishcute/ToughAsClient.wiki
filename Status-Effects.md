@@ -1,4 +1,17 @@
-WIP
+# Status Effects
+
+Tough as Client includes a few client side status effect. Status effects will either give the player some sort of disadvantage, or a way to counter a disadvantage.
+
+These effects consist of:
+- [Darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness)
+- [Dehydration](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dehydration)
+- [Drenched](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#drenched)
+- [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery)
+- [Hypernatremia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypernatremia)
+- [Hyperthermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hyperthermia)
+- [Hypothermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypothermia)
+- [Insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity)
+- [Refreshed](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#refreshed)
 
 ***
 
