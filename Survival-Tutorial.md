@@ -4,7 +4,7 @@ Moved over to wiki
 
 ## Getting started
 
-Probably the most important item for Tough as Client is the anvil. The anvil allows you to create [custom items](https://github.com/fishcute/ToughAsClient/wiki/Items). Custom items will allow you to survive much better, although not required to survive (Not required because anvils might be unaccessable in games like Skywars or Bedwars). 
+Probably the most important item for Tough as Client is the anvil. The anvil allows you to create [custom items](https://github.com/fishcute/ToughAsClient/wiki/Items). Custom items will allow you to survive much better, although not required to survive (Not required because anvils might be inaccessable in games like Skywars or Bedwars). 
 
 You might notice that you have a few extra bars. You can read more about them here:
 - [Temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature)
