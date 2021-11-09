@@ -40,4 +40,8 @@ Custom item classes must be registered in the `Registry` class. Items can be reg
 
 ### Custom items as an `InstantiableCustomItem`
 
-If you are creating items variants (things like [umbrellas](https://github.com/fishcute/ToughAsClient/wiki/Items#umbrellas) and [fans](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)), it is recommended to use this class. Otherwise, stick to using
+If you are creating items variants (things like [umbrellas](https://github.com/fishcute/ToughAsClient/wiki/Items#umbrellas) and [fans](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)), it is recommended to use this class. Otherwise, stick to creating items using [item objects](https://github.com/fishcute/ToughAsClient/wiki/For-Developers#custom-items-as-a-class).
+
+`InstantiableCustomItem` is very straightforward. Simply create one by creating a new instance of `InstantiableCustomItem`:
+
+`new InstantiableCustomItem(identifier, itemType, overrides, lore)`
