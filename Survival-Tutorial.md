@@ -1,6 +1,6 @@
 # Survival Tutorial
 
-Moved over to wiki
+This tutorial will hopefully help you in your survival with Tough as Client.
 
 ## Getting started
 
