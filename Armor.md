@@ -6,17 +6,17 @@ Tough as Client also comes with custom armor. Armor includes:
 ## How to acquire these items
 You can acquire these armor items by simply renaming armor pieces to their respective names. Below is a list of armor pieces.
 ### Custom Items
-- [Snow Hat](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Snow%20Armor.md), minecraft:leather_helmet
-- [Snow Jacket](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Snow%20Armor.md), minecraft:leather_chestplate
-- [Snow Pants](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Snow%20Armor.md), minecraft:leather_leggings
-- [Snow Boots](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Snow%20Armor.md), minecraft:leather_boots
-- [Running Shoes](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Running%20Shoes.md), minecraft:leather_boots
+- [Snow Hat](https://github.com/fishcute/ToughAsClient/wiki/Armor#snow-armor), minecraft:leather_helmet
+- [Snow Jacket](https://github.com/fishcute/ToughAsClient/wiki/Armor#snow-armor), minecraft:leather_chestplate
+- [Snow Pants](https://github.com/fishcute/ToughAsClient/wiki/Armor#snow-armor), minecraft:leather_leggings
+- [Snow Boots](https://github.com/fishcute/ToughAsClient/wiki/Armor#snow-armor), minecraft:leather_boots
+- [Running Shoes](https://github.com/fishcute/ToughAsClient/wiki/Armor#running-shoes), minecraft:leather_boots
 
 ***
 
 # Running Shoes
 
-Running shoes decrease the [stamina](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Stamina.md) taken when running.
+Running shoes decrease the [stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina) taken when running.
 
 ID: *Running Shoes, minecraft:leather_boots*
 
@@ -38,7 +38,7 @@ IDs:
 - *Snow Pants, minecraft:leather_leggings*
 - *Snow Boots, minecraft:leather_boots*
 
-Snow armor is meant to increase player's [temperatures](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Temperature.md) in cold environments. Each piece of snow armor has the same amount of warmth value, which is an increase of 10°.
+Snow armor is meant to increase player's [temperatures](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) in cold environments. Each piece of snow armor has the same amount of warmth value, which is an increase of 10°.
 
 *A player wearing a full set of snow armor*
 
