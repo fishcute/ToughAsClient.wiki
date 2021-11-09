@@ -8,9 +8,7 @@ Dehydration prevents the player from sprinting, and also prevents the player fro
 
 This effect will be applied when the player's [thirst](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md) is lower than 15
 
-
-
-
+***
 
 # Darkness
 
