@@ -6,7 +6,7 @@ WIP
 
 ![thirst](https://user-images.githubusercontent.com/47741160/140670044-57824ba1-36c6-4f4b-93fa-f5859a194293.png)
 
-Dehydration prevents the player from sprinting, and also prevents the player from eating "dry" foods.
+Dehydration prevents the player from sprinting, and also prevents the player from eating [dry foods (With a water value of 4 or less)](https://github.com/fishcute/ToughAsClient/wiki/Stats#water-altering-foods).
 
 This effect will be applied when the player's [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst) is lower than 15
 
