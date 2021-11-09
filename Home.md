@@ -2,7 +2,7 @@
 
 # Tough as Client Wiki
 
-Welcome to the Tough as Client Wiki!
+Welcome to the Tough as Client Wiki! This wiki documents almost everything about Tough as Client, and also includes a [survival guide](https://github.com/fishcute/ToughAsClient/wiki/Survival-Tutorial) for new users.
 
 Below is a list of Tough as Client's contents.
 
