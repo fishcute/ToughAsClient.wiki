@@ -40,7 +40,7 @@ The data file will only be created when you log off.
 
 ![server_load](https://user-images.githubusercontent.com/47741160/140837000-e8d85670-fce8-49d8-8573-5996ff1c9af7.png)
 
-# Errors
+# Data Errors
 
 If something goes wrong, you will be sent a toast when you leave/join a world/server. Usually if the mod fails to load data, the file either was messed up/corrupted or there might've been an update to Tough as Client. If the mod fails to save data, something went *really* wrong.
 
