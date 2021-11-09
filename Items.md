@@ -1,20 +1,20 @@
 # Custom Items
 
 Tough as Client comes with various custom items. These items include:
-- [Umbrellas (All colors)](https://github.com/fishcute/ToughAsClient/wiki/Items#umbrellas), minecraft:(color)_banner
-- [Fans (All colors)](https://github.com/fishcute/ToughAsClient/wiki/Items#fans), minecraft:(color)_carpet
-- [Thermometer](https://github.com/fishcute/ToughAsClient/wiki/Items#fans), minecraft:glass_bottle
-- [UV Sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer), minecraft:comparator
-- [Water Testing Kit](https://github.com/fishcute/ToughAsClient/wiki/Items#water-testing-kit), minecraft:observer
+- [Umbrellas (All colors)](https://github.com/fishcute/ToughAsClient/wiki/Items#umbrellas)
+- [Fans (All colors)](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)
+- [Thermometer](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)
+- [UV Sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer)
+- [Water Testing Kit](https://github.com/fishcute/ToughAsClient/wiki/Items#water-testing-kit)
 ## How to acquire these items
 In order to acquire these items, you must rename the respective items with their names and respective colors. For colored items (Umbrellas & Fans), simply put *(Color) (Item Name, eg. Fan)*.
 If you wanted a red umbrella, you would rename a red banner "Red Umbrella", and your banner will magically become an umbrella. Below is a list of items.
 ### Custom Items
-- UV Sterilizer
-- Water Testing Kit
-- Thermometer
-- (color) Umbrella
-- (color) Fan
+- UV Sterilizer, minecraft:comparator
+- Water Testing Kit, minecraft:observer
+- Thermometer, minecraft:glass_bottle
+- (color) Umbrella, minecraft:(color)_banner
+- (color) Fan, minecraft:(color)_carpet
 
 **More items may be added in the future**
 
