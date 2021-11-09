@@ -6,7 +6,7 @@ WIP
 
 Immediate temperature is the value that the player's temperature will eventually reach.
 
-For example, if the player is freezing in a tundra, then immediately enter a desert, the player's temperature will still be freezing, but the player's immediate temperature will be warm. Immediate temperature can be determined with a [thermometer](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Thermometer.md)
+For example, if the player is freezing in a tundra, then immediately enter a desert, the player's temperature will still be freezing, but the player's immediate temperature will be warm. Immediate temperature can be determined with a [thermometer](https://github.com/fishcute/ToughAsClient/wiki/Items#thermometer)
 
 ***
 
@@ -21,18 +21,18 @@ There are a few ways to decrease sanity:
 - Being too cold or too hot
 - Having health below 10
 - Having hunger below 10
-- Having [thirst](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md) below 22
+- Having [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst) below 22
 
 And a few ways to increase sanity:
 - Being above ground
-- Being near a [comforting entity](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Sanity.md#comforting-entities)
+- Being near a [comforting entity](https://github.com/fishcute/ToughAsClient/wiki/Stats#comforting-entities)
 - Being in a light level above 5
 
-When the player's sanity goes below 5, [insanity](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Insanity.md) will be applied.
+When the player's sanity goes below 5, [insanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#comforting-entities) will be applied.
 
 ### The Sanity Bar
 
-The sanity bar will display your current sanity. Unlike [stamina](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Stamina.md), [temperature](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Temperature.md), and [thirst](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md), the sanity bar is not always displayed. Sanity will not go down if the bar is not displayed.
+The sanity bar will display your current sanity. Unlike [stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina), [temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature), and [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst), the sanity bar is not always displayed. Sanity will not go down if the bar is not displayed.
 Conditions to display sanity bar:
 - Sanity is below 82
 - Player's y level is below 30
@@ -75,7 +75,7 @@ There are a few ways to decrease stamina:
 
 Stamina will regenerate over time without the requirement of player action. Holding shift will regenerate stamina faster. Having the strength effect will make the player regenerate stamina even faster. If the player has the speed effect applied, the player will not lose stamina by sprinting.
 
-When the player reaches the [last stage](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Stamina.md#stages), the player will recieve a [status message](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Miscellaneous/Status%20Message.md) informing them they are too tired to continue running.
+When the player reaches the [last stage](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Stamina.md#stages), the player will receive a [status message](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#status-message) informing them they are too tired to continue running.
 
 ### Stages
 
@@ -83,7 +83,7 @@ There are three different stages in the stamina bar, as seen below:
 
 ![bar](https://user-images.githubusercontent.com/47741160/140820216-b091ba0d-a8aa-4140-8829-8683e374f8ba.png)
 
-The first stage, or the rightmost/yellow stage, has the fastest regeration of all stages, and is the largest of all stages. In this stage, the player does not recieve any debuffs. This stage makes up 68% of the bar.
+The first stage, or the rightmost/yellow stage, has the fastest regeneration of all stages, and is the largest of all stages. In this stage, the player does not receive any debuffs. This stage makes up 68% of the bar.
 
 The second stage, or the middle/orange stage, has slower regeneration than the first stage. In this stage, the player cannot sprint. The player's FOV will also decrease. This stage makes up for 19% of the bar.
 
@@ -108,13 +108,13 @@ Some environmental factors that affects temperature:
 
 Some physical factors that affects temperature:
 - The player's armor
-- If the player has [hypothermia](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Hypothermia.md) effect
-- If the player is [drenched](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Drenched.md)
+- If the player has [hypothermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypothermia) effect
+- If the player is [drenched](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#drenched)
 
-Unlike other stats, temperature has a goal value, called [immediate temperature](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Immediate%20Temperature.md). This is the value the player's temperature will eventually reach.
+Unlike other stats, temperature has a goal value, called [immediate temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#immediate-temperature). This is the value the player's temperature will eventually reach.
 
-When the player's temperature goes above 74°, the player will recieve the [hyperthermia](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Hyperthermia.md) effect.
-Along with if the player's temperature goes below 8°, the player will recieve [hypothermia](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Hypothermia.md)
+When the player's temperature goes above 74°, the player will receive the [hyperthermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hyperthermia) effect.
+Along with if the player's temperature goes below 8°, the player will receive [hypothermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypothermia)
 
 *The temperature bar on the bottom of the three primary bars, located to the bottom right of the screen*
 
@@ -126,16 +126,16 @@ Along with if the player's temperature goes below 8°, the player will recieve [
 
 A typical in all survival mods, thirst naturally decreases overtime.
 
-Water can be regerated by:
+Water can be regenerated by:
 - Drinking water sources
 - Drinking potions
 - Eating [foods that give water](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md#water-altering-foods)
 
-Having the [refreshed](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Refreshed.md) effect will temporarily stop the player's natural loss of water.
+Having the [refreshed](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#refreshed) effect will temporarily stop the player's natural loss of water.
 
-When the player's thirst goes below 15, the player will recieve the [dehydration](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Dehydration.md) effect.
+When the player's thirst goes below 15, the player will receive the [dehydration](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dehydration) effect.
 
-Some effects that will decrease the player's thirst are [dysentery](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Dysentery.md) and [hypernatremia](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Hypernatremia.md).
+Some effects that will decrease the player's thirst are [dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) and [hypernatremia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypernatremia).
 
 ### Water altering foods
 Some foods that alter the player's water level are:
