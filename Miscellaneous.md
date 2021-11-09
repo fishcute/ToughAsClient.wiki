@@ -1,7 +1,7 @@
 # Cleaned Water
 
-Cleaned water can be created using the [UV Sterilizer](https://github.com/fishcute/ToughAsClient/blob/main/tutorial/UV%20Sterilizer.md). Cleaned water can be in any biome, and will prevent
-[Dysentery](https://github.com/fishcute/ToughAsClient/blob/main/tutorial/effects/Dysentery.md) and [Hypernatremia](https://github.com/fishcute/ToughAsClient/blob/main/tutorial/effects/Hypernatremia.md) from being
+Cleaned water can be created using the [UV Sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer). Cleaned water can be in any biome, and will prevent
+[Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) and [Hypernatremia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypernatremia) from being
 applied when the player drinks from the water source. Cleaned water has 3 uses, and as it is used up more, less sparkle particles will be displayed.
 
 Cleaned water will stay if attached to another water source, but will be removed if the water source is destroyed.
@@ -50,7 +50,7 @@ If something goes wrong, you will be sent a toast when you leave/join a world/se
 
 Status messages are used to inform the player of something.
 
-When a status message is played, it will be shown above your right bars ([Thirst](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Thirst.md), [Stamina](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Stamina.md), and [Temperature](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Stats/Temperature.md) by default)
+When a status message is played, it will be shown above your right bars ([Thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst), [Stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina), and [Temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) by default)
 
 Status messages can inform the player if they are thirsty, tired, cold/hot, and other things.
 
@@ -65,10 +65,10 @@ Status messages can inform the player if they are thirsty, tired, cold/hot, and 
 There are five different types of water types
 
 Water types:
-- OCEAN: Consists of ocean and beach biomes, Gives the [Hypernatremia](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Hypernatremia.md) effect when drunken
-- SWAMP: Consists of the swamp biome, Gives the [Dysentery](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Dysentery.md) effect when drunken
-- LAKE: Consists of lake, river, and jungle biomes, Has a chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Dysentery.md) effect when drunken
-- NORMAL: All other biomes, Has a low chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Dysentery.md) effect when drunken
-- SANITARY: Water cleaned with the [UV sterilizer](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/UV%20Sterilizer.md), Gives the [Refreshed](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Status%20Effects/Refreshed.md) effect when drunken
+- OCEAN: Consists of ocean and beach biomes, Gives the [Hypernatremia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypernatremia) effect when drunken
+- SWAMP: Consists of the swamp biome, Gives the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken
+- LAKE: Consists of lake, river, and jungle biomes, Has a chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken
+- NORMAL: All other biomes, Has a low chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken
+- SANITARY: Water cleaned with the [UV sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer), Gives the [Refreshed](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#refreshed) effect when drunken
 
-A biome's water type can be determined using the [water testing kit](https://github.com/fishcute/ToughAsClient/blob/main/Tutorial/Items/Water%20Testing%20Kit.md)
+A biome's water type can be determined using the [water testing kit](https://github.com/fishcute/ToughAsClient/wiki/Items#water-testing-kit)
