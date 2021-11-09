@@ -1,8 +1,6 @@
 # Stats
 
-Tough as Client comes with a few different stats. Stats are something that can increase or decrease depending on natural environment, player action, or just naturally. Stats will come with a downside if not maintained. Below is a list of all stats.
-
-### Player Stats
+Tough as Client comes with a few different stats. Stats are something that can increase or decrease depending on natural environment, player action, or just naturally. Stats will come with a downside if not maintained. Below is a list of all stats:
 - [Immediate Temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#immediate-temperature)
 - [Sanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#sanity)
 - [Stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina)
