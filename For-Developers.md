@@ -6,7 +6,7 @@ Tough as Client allows for mod creators to add their own custom items, custom ar
 
 ## Adding Tough as Client to your development environment
 
-WIP don't forget to do this future self.
+Currently WIP.
 
 ## Creating a custom item
 
