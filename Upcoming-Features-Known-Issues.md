@@ -8,3 +8,9 @@ Some features that may/may not be added in the future are:
 - (Maybe) Serene seasons support, or some sort of client side seasons (Most likely in a separate mod)
 
 ### Please suggest more ideas!
+
+# Known issues
+
+These are issues that have been discovered by the developer:
+- Sanity bar shows when standing on soul sand
+- Custom items don't work on servers with ProtocolLib installed
