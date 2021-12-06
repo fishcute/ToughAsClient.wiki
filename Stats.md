@@ -39,7 +39,7 @@ When the player's sanity goes below 5, [insanity](https://github.com/fishcute/To
 
 ### The Sanity Bar
 
-The sanity bar will display your current sanity. Unlike [stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina), [temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature), and [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst), the sanity bar is not always displayed. Sanity will not go down if the bar is not displayed.
+The sanity bar will display your current sanity. Unlike [stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina), [temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature), and [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst), the sanity bar is not always displayed. Sanity will not go down if the bar is not displayed. When the player's sanity goes below 40, the player will be unable to sleep.
 Conditions to display sanity bar:
 - Sanity is below 82
 - Player's y level is below 30
