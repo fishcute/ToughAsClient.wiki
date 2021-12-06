@@ -7,6 +7,7 @@ Some features that may/may not be added in the future are:
 - Server to Client networking (Kicks player if they don't have Tough as Client installed)
 - Blocks and (actual) fluids
 - (Maybe) ~~Serene~~ Fabric seasons support, or some sort of client side seasons (Most likely in a separate mod)
+- Server side version of mod (Actual items, blocks, etc.)
 - 1.17
 
 ### Please suggest more ideas!
