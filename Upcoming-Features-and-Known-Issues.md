@@ -10,7 +10,7 @@ Some features that may/may not be added in the future are:
 - Server side version of mod (Actual items, blocks, etc.)
 - 1.17
 
-### Please suggest more ideas!
+**Please suggest more ideas!**
 
 # Known issues
 
