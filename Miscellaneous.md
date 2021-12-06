@@ -65,10 +65,28 @@ Status messages can inform the player if they are thirsty, tired, cold/hot, and 
 There are five different types of water types
 
 Water types:
-- OCEAN: Consists of ocean and beach biomes, Gives the [Hypernatremia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypernatremia) effect when drunken
+- OCEAN: Consists of ocean and beach biomes, Gives the [Hypernatremia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypernatremia) effect when drunken.
 - SWAMP: Consists of the swamp biome, Gives the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken
-- LAKE: Consists of lake, river, and jungle biomes, Has a chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken
-- NORMAL: All other biomes, Has a low chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken
-- SANITARY: Water cleaned with the [UV sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer), Gives the [Refreshed](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#refreshed) effect when drunken
+- LAKE: Consists of lake, river, and jungle biomes, Has a chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken.
+- NORMAL: All other biomes, Has a low chance to give the [Dysentery](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#dysentery) effect when drunken.
+- SANITARY: Water cleaned with the [UV sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer), Gives the [Refreshed](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#refreshed) effect when drunken.
 
 A biome's water type can be determined using the [water testing kit](https://github.com/fishcute/ToughAsClient/wiki/Items#water-testing-kit)
+
+***
+
+# Languages
+
+Currently, Tough as Client only supports 1 world language, and supports the 5 easter egg languages. 
+
+More languages may come in the future.
+
+Supported languages:
+- English (US)/en_us
+- Pirate Speak/en_pt
+- ɥsᴉꞁᵷuƎ (uʍoᗡ ǝpᴉsd∩)/en_ud
+- Shakespearean English/enws
+- LOLCAT (Kingdum ov Katz)/lol_us
+WIP languages:
+- Anglish/enp (In-game, might need some changes)
+- Deutsch/de_de
