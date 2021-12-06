@@ -42,3 +42,4 @@ Below is a list of Tough as Client's contents.
 - [Data](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#data-saving)
 - [Status Messages](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#status-message)
 - [Water Types](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#water-types)
+- [Languages](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#languages)
