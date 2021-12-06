@@ -77,7 +77,7 @@ A biome's water type can be determined using the [water testing kit](https://git
 
 # Languages
 
-Currently, Tough as Client only supports 1 world language, and supports the 5 easter egg languages. 
+Currently, Tough as Client only supports 1 world language, and the 5 easter egg languages. 
 
 More languages may come in the future.
 
