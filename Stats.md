@@ -20,6 +20,7 @@ For example, if the player is freezing in a tundra, then immediately enter a des
 # Sanity
 
 Sanity will decrease and increase depending on the environmental conditions of your player.
+When the player's sanity goes below 40, the player will be unable to sleep.
 
 There are a few ways to decrease sanity:
 - Staying underground
@@ -39,7 +40,7 @@ When the player's sanity goes below 5, [insanity](https://github.com/fishcute/To
 
 ### The Sanity Bar
 
-The sanity bar will display your current sanity. Unlike [stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina), [temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature), and [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst), the sanity bar is not always displayed. Sanity will not go down if the bar is not displayed. When the player's sanity goes below 40, the player will be unable to sleep.
+The sanity bar will display your current sanity. Unlike [stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina), [temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature), and [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst), the sanity bar is not always displayed. Sanity will not go down if the bar is not displayed.
 Conditions to display sanity bar:
 - Sanity is below 82
 - Player's y level is below 30
