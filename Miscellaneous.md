@@ -81,12 +81,15 @@ Currently, Tough as Client only supports 1 world language, and supports the 5 ea
 
 More languages may come in the future.
 
-Supported languages:
+**Supported languages:**
+
 - English (US)/en_us
 - Pirate Speak/en_pt
 - ɥsᴉꞁᵷuƎ (uʍoᗡ ǝpᴉsd∩)/en_ud
 - Shakespearean English/enws
 - LOLCAT (Kingdum ov Katz)/lol_us
-WIP languages:
+
+**WIP languages:**
+
 - Anglish/enp (In-game, might need some changes)
 - Deutsch/de_de
