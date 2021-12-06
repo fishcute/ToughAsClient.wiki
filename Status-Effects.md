@@ -111,6 +111,7 @@ Insanity is a very complicated effect. While active, it will do various things s
 - Player will hear random sounds.
 - Something will be communicating with the player.
 
+When insanity is active, the player will be unable to place light sources.
 This effect will be applied when the player's [sanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#sanity) is below 5.
 
 *Something is watching...*
