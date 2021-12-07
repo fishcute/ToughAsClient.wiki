@@ -17,3 +17,8 @@ Some features that may/may not be added in the future are:
 These are issues that have been discovered by the developer:
 - Sanity bar shows when standing on soul sand
 - Custom items don't work on servers with ProtocolLib installed
+
+# TODO
+
+Some things that I shouldn't forget to do:
+- Remove StatusMessage#assign(), rename to play()
