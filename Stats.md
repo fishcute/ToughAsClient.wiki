@@ -1,6 +1,6 @@
 # Stats
 
-Tough as Client comes with a few different stats. Stats are something that can increase or decrease depending on natural environment, player action, or just naturally. Stats will come with a downside if not maintained. Below is a list of all stats:
+Tough as Client comes with a few different stats. Stats are something that can increase or decrease over time, or depending on the environment and player action. If not maintained, stats will come with a downside. Below is a list of all stats:
 - [Immediate Temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#immediate-temperature)
 - [Sanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#sanity)
 - [Stamina](https://github.com/fishcute/ToughAsClient/wiki/Stats#stamina)
@@ -19,7 +19,7 @@ For example, if the player is freezing in a tundra, then immediately enter a des
 
 # Sanity
 
-Sanity will decrease and increase depending on the environmental conditions of your player.
+Sanity will decrease and increase depending on the environment or the conditions of the player.
 When the player's sanity goes below 40, the player will be unable to sleep.
 
 There are a few ways to decrease sanity:
