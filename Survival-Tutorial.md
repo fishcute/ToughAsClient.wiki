@@ -1,6 +1,6 @@
 # Survival Tutorial
 
-This tutorial will hopefully help you in your survival with Tough as Client.
+This tutorial will go through some tips for survival and should hopefully help you understand the mod better.
 
 ## Getting started
 
