@@ -36,7 +36,7 @@ And a few ways to increase sanity:
 - Being near a [comforting entity](https://github.com/fishcute/ToughAsClient/wiki/Stats#comforting-entities)
 - Being in a light level above 5
 
-When the player's sanity goes below 5, [insanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#comforting-entities) will be applied.
+When the player's sanity goes below 5, [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity) will be applied.
 
 ### The Sanity Bar
 
