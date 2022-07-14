@@ -119,8 +119,9 @@ Some environmental factors that affects temperature:
 - Biome temperature
 - Daylight
 - Light level
-- If player is in water/rain
-- If player is standing on ice/snow
+- If the player is in water/rain
+- If the player is standing on ice/snow
+- If the player is standing near a heating block
 
 Some physical factors that affects temperature:
 - The player's armor
@@ -131,8 +132,19 @@ As the sun goes down, temperature will likely decrease. During the night, if a b
 
 Unlike other stats, temperature has a goal value, called [immediate temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#immediate-temperature). This is the value the player's temperature will eventually reach.
 
-When the player's temperature goes above 74°, the player will receive the [hyperthermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hyperthermia) effect.
+When the player's temperature goes above 74°, the player will receive the [hyperthermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hyperthermia) effect unless the player has fire resistance applied.
 Along with if the player's temperature goes below 8°, the player will receive [hypothermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypothermia)
+
+### Heating blocks
+
+Heating blocks will increase the player's temperature depending on how far away they are from the source. The closer the player is to the source, the warmer they will be.
+Heating blocks consist of:
+- Campfires
+- Soul Campfires
+- Lava
+- Fire
+- Soul Fire
+- Magma Blocks
 
 *The temperature bar on the bottom of the three primary bars, located to the bottom right of the screen*
 
