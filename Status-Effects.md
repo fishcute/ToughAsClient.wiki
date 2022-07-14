@@ -27,7 +27,7 @@ This effect will be applied when the player's [thirst](https://github.com/fishcu
 
 ![darkness](https://user-images.githubusercontent.com/47741160/140668809-9090182c-ad3d-4ac3-aca7-ae071fd5e32a.png)
 
-Darkness will temporarily darken the player's brightness. Inspired by the 1.19 Deep Dark.
+Darkness will temporarily darken the player's brightness. Inspired by the 1.19 version of darkness.
 
 This effect can be given when the player has [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity)
 
