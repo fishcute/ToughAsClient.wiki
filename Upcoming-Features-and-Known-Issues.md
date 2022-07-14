@@ -21,4 +21,4 @@ These are issues that have been discovered by the developer:
 # TODO
 
 Some things that I shouldn't forget to do:
-- Remove StatusMessage#assign(), rename to play()
+- Clean up the code
