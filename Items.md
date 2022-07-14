@@ -122,3 +122,7 @@ ID: *Ice Pack, minecraft:ice*, *Ice Pack, minecraft:packed_ice*, *Ice Pack, mine
 When held, this item will decrease your [temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) slightly. Ice Packs can be made out of ice, packed ice, or blue ice. Ice is the least effective, packed ice is the second most effective, and blue ice is the most effective at cooling you.
 
 The ice pack is also used to power Cooling Armor.
+
+*All the ice packs, starting with regular ice, packed ice, and blue ice going from left to right*
+
+![ice](https://user-images.githubusercontent.com/47741160/179051978-9c53c40f-0856-4404-907c-97234d5b1d47.png)
