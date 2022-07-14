@@ -135,9 +135,13 @@ This effect will be applied when the player's [sanity](https://github.com/fishcu
 - Insanity III is applied at sanity level 20
 - Insanity IV is applied at sanity level 10
 
+*The player's stats display when Insanity III+ is applied*
+
+![2022-07-14_16 11 30](https://user-images.githubusercontent.com/47741160/179074809-2086808d-547b-4281-9a55-4f2b2cd6b3ab.png)
+
 *Something is watching...*
 
-![2021-11-07_20 12 37](https://user-images.githubusercontent.com/47741160/140669937-3042f8fc-e5f4-4cd4-958b-9997e00a3e39.png)
+![2022-07-14_16 15 55](https://user-images.githubusercontent.com/47741160/179075415-ba4c7101-02b2-460b-a7ad-8696dfceab0c.png)
 
 ***
 
