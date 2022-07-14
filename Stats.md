@@ -127,6 +127,8 @@ Some physical factors that affects temperature:
 - If the player has [hypothermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hypothermia) effect
 - If the player is [drenched](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#drenched)
 
+As the sun goes down, temperature will likely decrease. During the night, if a biome has a low humidity, temperatures will often plummet to freezing. Some biomes that show this behavior are deserts and savannahs. If a biome has a high humidity, the temperature at night will not drop too much.
+
 Unlike other stats, temperature has a goal value, called [immediate temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#immediate-temperature). This is the value the player's temperature will eventually reach.
 
 When the player's temperature goes above 74°, the player will receive the [hyperthermia](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#hyperthermia) effect.
