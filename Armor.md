@@ -3,6 +3,8 @@
 Tough as Client also comes with armor. Armor includes:
 - [Snow Armor](https://github.com/fishcute/ToughAsClient/wiki/Armor#snow-armor)
 - [Running Shoes](https://github.com/fishcute/ToughAsClient/wiki/Armor#running-shoes)
+- [Cooling Armor](https://github.com/fishcute/ToughAsClient/wiki/Armor#cooling-armor)
+- [Clearsight Spectacles](https://github.com/fishcute/ToughAsClient/wiki/Armor#clearsight-spectacles)
 ## How to acquire these items
 You can acquire these armor items by simply renaming armor pieces to their respective names. Below is a list of armor pieces.
 ### Items
