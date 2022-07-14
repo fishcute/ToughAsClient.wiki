@@ -38,7 +38,7 @@ IDs:
 - *Snow Pants, minecraft:leather_leggings*
 - *Snow Boots, minecraft:leather_boots*
 
-Snow armor is meant to increase player's [temperatures](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) in cold environments. Each piece of snow armor has the same amount of warmth value, which is an increase of 10°.
+Snow armor is meant to increase the player's [temperatures](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) in cold environments. Each piece of snow armor has the same amount of warmth value, which is an increase of 10°.
 
 *A player wearing a full set of snow armor*
 
@@ -56,7 +56,7 @@ IDs:
 - *Cooling Leggings, minecraft:chainmail_leggings*
 - *Cooling Boots, minecraft:chainmail_boots*
 
-Cooling armor will decrease your [temperatures](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) in warm environments. In order for these armor pieces to function, you must have an [ice pack](https://github.com/fishcute/ToughAsClient/wiki/Items#ice-pack) anywhere in your inventory. The amount you are cooled by will depend on how many armor pieces you are wearing of this set, and what tier ice pack you have. A normal ice pack will cool you `2° * # of armor pieces`. Meanwhile, a normal packed ice pack will cool you `6° * # of armor pieces`. And for blue ice, you will be cooled `10° * # of armor pieces`. When you are wearing the armor set with an ice pack, it will turn more blue, and two bars of ice will appear on the back of your character.
+Cooling armor will decrease the player's [temperatures](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) in warm environments. In order for these armor pieces to function, the player must have an [ice pack](https://github.com/fishcute/ToughAsClient/wiki/Items#ice-pack) anywhere in their inventory. The amount the player is cooled by will depend on how many armor pieces of this set they are wearing, and what tier ice pack they have. A normal ice pack will cool `2° * # of armor pieces`. Meanwhile, a normal packed ice pack will cool `6° * # of armor pieces`. And for blue ice, the player will be cooled `10° * # of armor pieces`. When the player is wearing the armor set with an ice pack, it will turn more blue, and two bars of ice will appear on the back of the character.
 
 *A player wearing cooling armor without an ice pack*
 
@@ -65,3 +65,19 @@ Cooling armor will decrease your [temperatures](https://github.com/fishcute/Toug
 *A player wearing cooling armor with an ice pack*
 
 ![2022-07-14_15 27 32](https://user-images.githubusercontent.com/47741160/179069024-2a59b71b-354b-4f68-b8de-df0c60e0a081.png)
+
+***
+
+# Clearsight Spectacles
+
+These goggles will allow the player to remove annoying things covering your UI, and also make [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity) a bit more manageable. No, this isn't Thaumcraft.
+
+IDs:
+- *Clearsight Spectacles, minecraft:golden_helmet*
+
+Clearsight spectacles removes the visual effect of overheating, freezing, and going insane. Along with this, when the player has level III [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity), stats will not be hidden. The effect of [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) will also be stopped. If this item has any sort of enchantment, it will not function.
+
+*A player wearing Clearsight Spectacles*
+
+![2022-07-14_15 40 49](https://user-images.githubusercontent.com/47741160/179072175-1f5096c9-e420-4a8c-93e9-63ba9b62b3ec.png)
+
