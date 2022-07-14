@@ -1,11 +1,11 @@
-# Custom Armor
+# Armor
 
-Tough as Client also comes with custom armor. Armor includes:
+Tough as Client also comes with armor. Armor includes:
 - [Snow Armor](https://github.com/fishcute/ToughAsClient/wiki/Armor#snow-armor)
 - [Running Shoes](https://github.com/fishcute/ToughAsClient/wiki/Armor#running-shoes)
 ## How to acquire these items
 You can acquire these armor items by simply renaming armor pieces to their respective names. Below is a list of armor pieces.
-### Custom Items
+### Items
 - Snow Hat, minecraft:leather_helmet
 - Snow Jacket, minecraft:leather_chestplate
 - Snow Pants, minecraft:leather_leggings
