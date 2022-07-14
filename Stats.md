@@ -7,6 +7,8 @@ Tough as Client comes with a few different stats. Stats are something that can i
 - [Temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature)
 - [Thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst)
 
+The maximum number any stat can be is 82, and the minimum number any stat can be is 0.
+
 ***
 
 # Immediate Temperature
