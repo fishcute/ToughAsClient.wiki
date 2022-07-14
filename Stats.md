@@ -30,13 +30,19 @@ There are a few ways to decrease sanity:
 - Having health below 10
 - Having hunger below 10
 - Having [thirst](https://github.com/fishcute/ToughAsClient/wiki/Stats#thirst) below 22
+- Holding a [cursed lantern](https://github.com/fishcute/ToughAsClient/wiki/Items#cursed-lantern)
 
 And a few ways to increase sanity:
 - Being above ground
 - Being near a [comforting entity](https://github.com/fishcute/ToughAsClient/wiki/Stats#comforting-entities)
 - Being in a light level above 5
 
-When the player's sanity goes below 5, [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity) will be applied.
+[Insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity) will be applied when sanity goes below 40, but will get worse as sanity continues to drop.
+
+Insanity I is applied at sanity level 40
+Insanity II is applied at sanity level 30
+Insanity III is applied at sanity level 20
+Insanity IV is applied at sanity level 10
 
 ### The Sanity Bar
 
