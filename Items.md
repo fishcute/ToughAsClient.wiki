@@ -100,3 +100,15 @@ This status message can be:
 *The player recieving a [status message](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#status-message) from the water testing kit*
 
 ![2021-11-07_17 27 15](https://user-images.githubusercontent.com/47741160/140664271-edccf790-3b82-4ed0-8356-6761c7c7f210.png)
+
+***
+
+# Cursed Lantern
+
+ID: *Cursed Lantern, minecraft:dragon_breath*
+
+When held, this item will keep your [immediate temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#immediate-temperature) at a constant mild temperature. Holding the cursed lantern will also slowly drain your [sanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#sanity) no matter your condition or location. Along with this, dark purple flames will appear around the player.
+
+*The player holding the cursed lantern*
+
+![cursed_lantern](https://user-images.githubusercontent.com/47741160/179029734-a95f1241-620f-4d53-b0f9-c8c0fe507405.png)
