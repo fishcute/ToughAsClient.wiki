@@ -112,3 +112,13 @@ When held, this item will keep your [immediate temperature](https://github.com/f
 *The player holding the cursed lantern*
 
 ![cursed_lantern](https://user-images.githubusercontent.com/47741160/179029734-a95f1241-620f-4d53-b0f9-c8c0fe507405.png)
+
+***
+
+# Ice Pack
+
+ID: *Ice Pack, minecraft:ice*, *Ice Pack, minecraft:packed_ice*, *Ice Pack, minecraft:blue_ice*
+
+When held, this item will decrease your [temperature](https://github.com/fishcute/ToughAsClient/wiki/Stats#temperature) slightly. Ice Packs can be made out of ice, packed ice, or blue ice. Ice is the least effective, packed ice is the second most effective, and blue ice is the most effective at cooling you.
+
+The ice pack is also used to power Cooling Armor.
