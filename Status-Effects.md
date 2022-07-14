@@ -103,12 +103,25 @@ This effect will be applied when the player's [temperature](https://github.com/f
 
 ![insanity](https://user-images.githubusercontent.com/47741160/140669411-65c66040-32b0-452f-a86e-9954d777a4e9.png)
 
-Insanity is a very complicated effect. While active, it will do various things such as:
-- Player will uncontrollably move around randomly.
-- Player's selected hotbar slot will randomly change.
-- Player will have the [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) effect applied randomly.
-- Player will recieve random [status messages](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#status-message).
+Insanity is a very complicated effect. It has a maximum amplifier of 4, and each amplifier level will progressively get worse for the player. Each amplifier will have things from previous amplifiers.
+
+While active, this effect will do various things.
+
+**Insanity I**
+- Player will receive random [status messages](https://github.com/fishcute/ToughAsClient/wiki/Miscellaneous#status-message).
 - Player will hear random sounds.
+
+**Insanity II**
+- Player will have the [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) effect applied randomly (10 seconds).
+
+**Insanity III**
+- Player will uncontrollably move around randomly.
+- Player's health, hunger, and [stats](https://github.com/fishcute/ToughAsClient/wiki/Stats) will be hidden.
+- Player will have the [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) effect applied randomly (18 seconds).
+
+**Insanity IV**
+- Player's selected hotbar slot will randomly change.
+- Player will have the [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) effect applied randomly (25 seconds).
 - Something will be communicating with the player.
 
 When insanity is active, the player will be unable to place light sources.
