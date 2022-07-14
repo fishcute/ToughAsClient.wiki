@@ -121,7 +121,7 @@ Some environmental factors that affects temperature:
 - Light level
 - If the player is in water/rain
 - If the player is standing on ice/snow
-- If the player is standing near a heating block
+- If the player is standing near a [heating block](https://github.com/fishcute/ToughAsClient/wiki/Stats#heating-blocks)
 
 Some physical factors that affects temperature:
 - The player's armor
