@@ -6,6 +6,8 @@ Tough as Client comes with various items. These items include:
 - [Thermometer](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)
 - [UV Sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer)
 - [Water Testing Kit](https://github.com/fishcute/ToughAsClient/wiki/Items#water-testing-kit)
+- [Cursed Lantern](https://github.com/fishcute/ToughAsClient/wiki/Items#cursed-lantern)
+- [Ice Pack](https://github.com/fishcute/ToughAsClient/wiki/Items#ice-pack)
 ## How to acquire these items
 In order to acquire these items, you must rename the respective items with their names and respective colors. For colored items (Umbrellas & Fans), simply put *(Color) (Item Name, eg. Fan)*.
 If you wanted a red umbrella, you would rename a red banner "Red Umbrella", and your banner will magically become an umbrella. Below is a list of items.
