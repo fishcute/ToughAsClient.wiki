@@ -126,7 +126,14 @@ While active, this effect will do various things.
 
 When insanity is active, the player will be unable to place light sources.
 
-This effect will be applied when the player's [sanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#sanity) is below 5.
+Most visual effects (darkness, dark vignette, watching) can be stopped using [clearsight spectacles](https://github.com/fishcute/ToughAsClient/wiki/Armor#clearsight-spectacles)
+
+This effect will be applied when the player's [sanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#sanity) is below 40, but will get worse as sanity continues to drop.
+
+- Insanity I is applied at sanity level 40
+- Insanity II is applied at sanity level 30
+- Insanity III is applied at sanity level 20
+- Insanity IV is applied at sanity level 10
 
 *Something is watching...*
 
