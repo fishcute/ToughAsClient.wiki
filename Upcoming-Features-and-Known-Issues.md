@@ -18,7 +18,6 @@ Some features that may/may not be added in the future are:
 These are issues that have been discovered by the developer:
 - Sanity bar shows when standing on soul sand
 - Custom items don't work on servers with ProtocolLib installed
-- (Going to be fixed soon) Daylight cycle affects temperature in the nether/end
 
 # TODO
 
