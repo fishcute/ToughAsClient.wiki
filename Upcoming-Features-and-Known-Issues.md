@@ -10,6 +10,7 @@ Some features that may/may not be added in the future are:
 - Server side version of mod (Actual items, blocks, etc.)
 - 1.17
 - Dysentery, Hyperthermia, and Hypothermia might get changed
+- Stamina system will get reworked
 
 **Please suggest more ideas!**
 
