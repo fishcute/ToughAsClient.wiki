@@ -9,7 +9,7 @@ Some features that may/may not be added in the future are:
 - (Maybe) ~~Serene~~ Fabric seasons support, or some sort of client side seasons (Most likely in a separate mod)
 - Server side version of mod (Actual items, blocks, etc.)
 - 1.17
-- Dysentery, Hyperthermia, and Hypothermia might get changed
+- Dysentery, Hyperthermia, Dehydration, and Hypothermia might get changed
 - Stamina system will get reworked
 
 **Please suggest more ideas!**
