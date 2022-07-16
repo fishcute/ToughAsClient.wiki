@@ -9,15 +9,19 @@ Below is a list of Tough as Client's contents.
 ### Contents
 
 [**Items:**](https://github.com/fishcute/ToughAsClient/wiki/Items)
-- [Fans](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)
-- [Umbrellas](https://github.com/fishcute/ToughAsClient/wiki/Items#umbrellas)
+- [Umbrellas (All colors)](https://github.com/fishcute/ToughAsClient/wiki/Items#umbrellas)
+- [Fans (All colors)](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)
+- [Thermometer](https://github.com/fishcute/ToughAsClient/wiki/Items#fans)
 - [UV Sterilizer](https://github.com/fishcute/ToughAsClient/wiki/Items#uv-sterilizer)
 - [Water Testing Kit](https://github.com/fishcute/ToughAsClient/wiki/Items#water-testing-kit)
-- [Thermometer](https://github.com/fishcute/ToughAsClient/wiki/Items#thermometer)
+- [Cursed Lantern](https://github.com/fishcute/ToughAsClient/wiki/Items#cursed-lantern)
+- [Ice Pack](https://github.com/fishcute/ToughAsClient/wiki/Items#ice-pack)
 
 [**Armors:**](https://github.com/fishcute/ToughAsClient/wiki/Armor)
 - [Snow Armor](https://github.com/fishcute/ToughAsClient/wiki/Armor#snow-armor)
 - [Running Shoes](https://github.com/fishcute/ToughAsClient/wiki/Armor#running-shoes)
+- [Cooling Armor](https://github.com/fishcute/ToughAsClient/wiki/Armor#cooling-armor)
+- [Clearsight Spectacles](https://github.com/fishcute/ToughAsClient/wiki/Armor#clearsight-spectacles)
 
 [**Status Effects**](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects)
 - [Darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness)
