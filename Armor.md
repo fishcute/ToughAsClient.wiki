@@ -77,7 +77,9 @@ These goggles allow the player to remove overlays covering your UI, and also mak
 IDs:
 - *Clearsight Spectacles, minecraft:golden_helmet*
 
-Clearsight spectacles removes the visual effect of overheating, freezing, and going insane. Along with this, when the player has level III [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity), stats will not be hidden. The effect of [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) will also be stopped. If this item has any sort of enchantment, it will not function.
+Clearsight spectacles removes the visual effect of overheating, freezing, and going insane. Along with this, when the player has level III [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity), stats will not be hidden. The effect of [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) will also be stopped. 
+
+If this item has any enchantments on it, it will not function.
 
 *A player wearing Clearsight Spectacles*
 
