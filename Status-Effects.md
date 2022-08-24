@@ -126,7 +126,7 @@ While active, this effect will do various things.
 
 When insanity is active, the player will be unable to place light sources.
 
-Most visual effects (darkness, dark vignette, watching) can be stopped using [clearsight spectacles](https://github.com/fishcute/ToughAsClient/wiki/Armor#clearsight-spectacles)
+Most visual effects (darkness, dark vignette, watching) can be hidden using [clearsight spectacles](https://github.com/fishcute/ToughAsClient/wiki/Armor#clearsight-spectacles)
 
 This effect will be applied when the player's [sanity](https://github.com/fishcute/ToughAsClient/wiki/Stats#sanity) is below 40, but will get worse as sanity continues to drop.
 
