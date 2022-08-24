@@ -1,5 +1,7 @@
 # For Developers
 
+**This page is probably out of date, so do not use it!**
+
 Tough as Client allows for mod creators to add their own custom items, custom armors, custom status effects, and more. This page will go through how to use Tough as Client to create client-side things.
 
 These features might be moved to a library mod.
