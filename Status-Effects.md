@@ -103,7 +103,7 @@ This effect will be applied when the player's [temperature](https://github.com/f
 
 ![insanity](https://user-images.githubusercontent.com/47741160/140669411-65c66040-32b0-452f-a86e-9954d777a4e9.png)
 
-Insanity is a very complicated effect. It has a maximum amplifier of 4, and each amplifier level will progressively get worse for the player. Each amplifier will have things from previous amplifiers.
+Insanity is a very complicated effect. It has a maximum amplifier of 4, and each amplifier level will progressively get worse for the player. Each amplifier will have effects from previous amplifiers.
 
 While active, this effect will do various things.
 
