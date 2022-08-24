@@ -115,7 +115,7 @@ While active, this effect will do various things.
 - Player will have the [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) effect applied randomly (10 seconds).
 
 **Insanity III**
-- Player will uncontrollably move around randomly.
+- Player will occasionally move around uncontrollably.
 - Player's health, hunger, and [stats](https://github.com/fishcute/ToughAsClient/wiki/Stats) will be hidden.
 - Player will have the [darkness](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#darkness) effect applied randomly (18 seconds).
 
