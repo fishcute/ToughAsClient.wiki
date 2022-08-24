@@ -72,7 +72,7 @@ Cooling armor will decrease the player's [temperatures](https://github.com/fishc
 
 # Clearsight Spectacles
 
-These goggles will allow the player to remove annoying things covering your UI, and also make [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity) a bit more manageable. No, this isn't Thaumcraft.
+These goggles allow the player to remove overlays covering your UI, and also make [insanity](https://github.com/fishcute/ToughAsClient/wiki/Status-Effects#insanity) a bit more tolerable. No, this isn't Thaumcraft.
 
 IDs:
 - *Clearsight Spectacles, minecraft:golden_helmet*
