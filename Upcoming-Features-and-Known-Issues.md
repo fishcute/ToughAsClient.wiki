@@ -19,6 +19,7 @@ Some features that may/may not be added in the future are:
 These are issues that have been discovered by the developer:
 - Sanity bar shows when standing on soul sand
 - Custom items don't work on servers with ProtocolLib installed
+- When another player drinks a potion, you will receive the Refreshed effect
 
 # TODO
 
